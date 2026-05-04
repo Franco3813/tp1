@@ -8,3 +8,5 @@ El archivo .gitignore se debe crear justo antes de realizar el primer git commit
 
 ### ¿Cómo configuraría el archivo .gitignore?
 Se configura creando un archivo .gitignore en la raíz del proyecto y agregando reglas para indicar qué archivos o carpetas no debe rastrear Git (por ejemplo, node_modules/, *.log, .env). Cada línea representa un patrón a ignorar
+
+eta madre funciona
